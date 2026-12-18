@@ -1,89 +1,78 @@
 # Student Course Management and Learning Progress Tracking System
 
-## 📌 Problem Statement
-Educational institutions often manage student enrollment, assignments, attendance, and performance using spreadsheets or manual records. This leads to data duplication, errors, and difficulty tracking student progress.
+A web-based platform to manage student enrollments, courses, assessments, and learning progress in one place.
 
-This project provides a centralized web-based system to manage courses, student enrollments, assignments, and learning progress efficiently.
+## 1. Problem Statement
 
-## 🚀 Features
+Educational institutions often manage student records, course enrollments, assignments, and grades using spreadsheets or paper files. This causes:
 
-### 👨‍🎓 Student
-- Register and Login
-- View and Update Profile
-- Browse Available Courses
-- Enroll in Courses
-- View Assignments and Marks
-- Check Attendance
-- Track Learning Progress
+- Scattered and duplicated data that is hard to keep consistent.
+- No real-time view of a student's learning progress.
+- Manual, time-consuming grade and attendance calculations.
+- Poor visibility for instructors on struggling students.
+- Limited ways for students to track their own performance.
 
-### 👨‍🏫 Instructor
-- Create and Manage Courses
-- Add Course Modules
-- Upload Assignments
-- Update Student Marks
-- Monitor Student Attendance
-- Track Student Progress
+**Goal:** Build a centralized system where administrators manage courses and students, instructors track performance, and students monitor their own learning progress.
 
-### 👨‍💼 Admin
-- Manage Students and Instructors
-- Manage Course Catalog
-- Manage Enrollments
-- Monitor System Activities
-- Generate Performance Reports
+## 2. Features
 
-## 🛠️ Tech Stack
+### Admin
+- Manage students, instructors, and courses (Add, Edit, Delete, View).
+- Assign instructors to courses.
+- View system-wide reports.
+
+### Instructor
+- Create and update course content and modules.
+- Record marks, assignments, and attendance.
+- View class performance and identify low performers.
+
+### Student
+- Register, log in, and manage profile.
+- Browse and enroll in courses.
+- View grades, attendance, and completion percentage.
+- Track progress through dashboards and charts.
+
+### Common
+- Role-based authentication and authorization.
+- Search and filter courses and students.
+- Progress analytics (course completion %, average scores, trends).
+- Responsive user interface.
+
+## 3. Tech Stack
 
 | Layer | Technology |
 |---|---|
-| Frontend | HTML, CSS, JavaScript |
+| Frontend | React.js, HTML5, CSS3, Bootstrap / Tailwind CSS |
 | Backend | Node.js, Express.js |
-| Database | MySQL |
+| Database | MongoDB (Mongoose) |
 | Authentication | JWT, bcrypt |
-| Tools | VS Code, Git, GitHub, Postman |
+| Charts | Chart.js / Recharts |
+| Version Control | Git, GitHub |
+| Tools | VS Code, Postman |
 
-## 📂 Project Structure
+## 4. Project Roadmap
 
-```text
-Student-Course-Management/
-│
-├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-│
-├── backend/
-│   ├── server.js
-│   └── routes/
-│
-├── database/
-│   └── database.sql
-│
-├── docs/
-│
-└── README.md
+| Week | Milestone |
+|---|---|
+| 1 | Repository setup, problem statement, features, and tech stack |
+| 2+ | To be updated as the course progresses |
+
+## 5. Getting Started
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/<your-username>/student-course-management-system.git
 ```
 
-## 📅 Project Development
+### Navigate to the Project Folder
 
-### Week 1: Repository Setup and Documentation
+```bash
+cd student-course-management-system
+```
 
-- [x] Create GitHub Repository
-- [x] Prepare Problem Statement
-- [x] Identify Project Features
-- [x] Select Technology Stack
-- [x] Create README Documentation
+Setup instructions for frontend and backend will be added in later weeks.
 
+## 6. Author
 
-
-## 🔮 Future Enhancements
-
-- Develop responsive frontend pages.
-- Implement backend APIs.
-- Integrate MySQL database.
-- Implement secure authentication.
-- Create Student, Instructor, and Admin dashboards.
-- Add course progress tracking and reports.
-
-## 👨‍💻 Conclusion
-
-The Student Course Management and Learning Progress Tracking System aims to simplify academic management by providing a centralized platform for students, instructors, and administrators.
+**Akash Raj T**
